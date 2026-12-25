@@ -13,12 +13,20 @@ I write code in Java, Python, C++ and C#, and I know SQL basics. I work on both 
 | Programming | Java, Python, C++, C#, SQL |
 | Testing and tools | Software testing, Git, Windows, Linux |
 | Networking | VLAN, VTP, inter-VLAN routing, Cisco Packet Tracer |
-| Office | Excel, Word, PowerPoint |
+| Design and websites | Screens, user flows and web pages, built with AI tools |
+| Security | Permissions, safe defaults, care with user data |
+| Office and writing | Excel, Word, PowerPoint, requirements and reports |
 
 ### Education
 
-BSc in Computer Science and Engineering, American International University-Bangladesh (AIUB), 2024 to present
+- **BSc in Computer Science and Engineering**, American International University-Bangladesh (AIUB), 2024 to present
+- **Higher Secondary Certificate**, Shahid Mamun Mahmud Police Line School and College, Rajshahi, 2023
+- **Secondary School Certificate**, Haji Muhammad Mohsin Govt. High School, Rajshahi, 2021
 
 ### Volunteer experience
 
 **Volunteer, VUES Department, AIUB** (1 year). Work in the university management system (UMS), supporting student portal accounts and admission tasks.
+
+### Languages
+
+Bangla and English
