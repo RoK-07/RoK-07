@@ -21,4 +21,4 @@ BSc in Computer Science and Engineering, American International University-Bangl
 
 ### Volunteer experience
 
-**Admission volunteer, AIUB.** Work under the university management system (UMS) during admissions, including student portal (VUES) accounts.
+**Volunteer, VUES Department, AIUB** (1 year). Work in the university management system (UMS), supporting student portal accounts and admission tasks.
