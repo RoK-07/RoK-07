@@ -1,6 +1,6 @@
 # S. M. Shariar Raka
 
-Hi, I'm Raka, a 4th-year Computer Science and Engineering student at AIUB in Bangladesh. I am looking for an internship or a junior role in software development, software testing or IT support.
+Hi, I'm Raka, a 4th-year Computer Science and Engineering student at AIUB in Bangladesh. I am looking for an internship or a junior role in software development, AI development, software testing or IT support.
 
 I write code in Java, Python, C++ and C#, and I know SQL basics. I work on both Windows and Linux, and I practise networking in Cisco Packet Tracer. When something breaks, I test it step by step until I find the cause. I use AI tools to work faster, and I check the results myself.
 
@@ -19,6 +19,6 @@ I write code in Java, Python, C++ and C#, and I know SQL basics. I work on both 
 
 BSc in Computer Science and Engineering, American International University-Bangladesh (AIUB), 2024 to present
 
-### Volunteering
+### Volunteer experience
 
-Admission volunteer, AIUB
+**Admission volunteer, AIUB.** Work under the university management system (UMS) during admissions, including student portal (VUES) accounts.
