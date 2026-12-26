@@ -2,7 +2,7 @@
 
 Hi, I'm Raka, a 4th-year Computer Science and Engineering student at AIUB in Bangladesh. I am looking for an internship or a junior role in software development, AI development, software testing or IT support.
 
-I write code in Java, Python, C++ and C#, and I know SQL basics. I work on both Windows and Linux, and I practise networking in Cisco Packet Tracer. When something breaks, I test it step by step until I find the cause. I use AI tools to work faster, and I check the results myself.
+I write code in Java, Python, C++ and C#, and I know SQL basics. I work on both Windows and Linux, and I practise networking in Cisco Packet Tracer. When something breaks, I test it step by step until I find the cause.
 
 **[Portfolio](https://rok-07.github.io)** · **[CV (PDF)](https://rok-07.github.io/Raka-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/s-m-shariar-raka-a7a60a395)** · **[Email](mailto:smshariarraka07@gmail.com)**
 
@@ -13,7 +13,7 @@ I write code in Java, Python, C++ and C#, and I know SQL basics. I work on both 
 | Programming | Java, Python, C++, C#, SQL |
 | Testing and tools | Software testing, Git, Windows, Linux |
 | Networking | VLAN, VTP, inter-VLAN routing, Cisco Packet Tracer |
-| Design and websites | Screens, user flows and web pages, built with AI tools |
+| Design and websites | Screens, user flows and web pages |
 | Security | Permissions, safe defaults, care with user data |
 | Office and writing | Excel, Word, PowerPoint, requirements and reports |
 
