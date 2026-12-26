@@ -12,7 +12,7 @@ I write code in Java, Python, C++ and C#, and I know SQL basics. I work on both 
 | :-- | :-- |
 | Programming | Java, Python, C++, C#, SQL |
 | Testing and tools | Software testing, Git, Windows, Linux |
-| Networking | VLAN, VTP, inter-VLAN routing, Cisco Packet Tracer |
+| Networking | Cisco Packet Tracer (university coursework) |
 | Design and websites | Screens, user flows and web pages |
 | Security | Permissions, safe defaults, care with user data |
 | Office and writing | Excel, Word, PowerPoint, requirements and reports |
